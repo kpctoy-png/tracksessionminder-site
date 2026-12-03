@@ -195,3 +195,4 @@ h1,h2{overflow-wrap:break-word;min-width:0}
 .proven .ev{background:var(--white)}
 @media(max-width:520px){.float-support{position:static;display:block;margin:0 16px 16px;text-align:center}}
 picture{display:contents}
+picture>source{display:none}
