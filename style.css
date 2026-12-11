@@ -215,3 +215,6 @@ picture>source{display:none}
 .cs-risk{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
 .cs-risk li{background:var(--white);border:3px solid var(--navy);border-radius:12px;padding:9px 12px;text-align:center;font-weight:800;color:var(--navy)}
 .cs-email{margin:10px 0 0}
+.cs-tag p.cs-price{font-size:64px;line-height:1}.cs-tag p.cs-price small{font-size:20px;font-style:normal;font-weight:700}
+@media(max-width:520px){.cs-tag p.cs-price{font-size:54px}}
+.cs-plan-price{display:block;color:var(--orange-ink);font-size:24px;font-weight:900;font-style:italic}
