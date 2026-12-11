@@ -212,3 +212,5 @@ picture>source{display:none}
 @media(max-width:820px){.cs-in{grid-template-columns:minmax(0,1fr)}.clubsplash h2.title{font-size:30px}}
 @media(max-width:520px){.cs-in{padding-top:32px;padding-bottom:32px}.cs-tag p.cs-big{font-size:36px}}
 .cs-drivers{margin:14px 0 0}
+.cs-risk{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.cs-risk li{background:var(--white);border:3px solid var(--navy);border-radius:12px;padding:9px 12px;text-align:center;font-weight:800;color:var(--navy)}
