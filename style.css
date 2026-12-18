@@ -224,3 +224,4 @@ picture>source{display:none}
 .quote.short{margin-top:28px}
 .quote.short blockquote p{font-size:20px;font-weight:700;font-style:italic;color:var(--navy)}
 @media (max-width:640px){.quote{padding:16px 16px 14px;border-left-width:8px}.quote blockquote p{font-size:16px}.quote.short blockquote p{font-size:18px}}
+.evcol{display:grid;gap:16px;align-content:start}
