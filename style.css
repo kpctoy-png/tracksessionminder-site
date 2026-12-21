@@ -218,3 +218,13 @@ picture>source{display:none}
 .cs-tag p.cs-price{font-size:64px;line-height:1}.cs-tag p.cs-price small{font-size:20px;font-style:normal;font-weight:700}
 @media(max-width:520px){.cs-tag p.cs-price{font-size:54px}}
 .cs-plan-price{display:block;color:var(--orange-ink);font-size:24px;font-weight:900;font-style:italic}
+/* club testimonial */
+.quote{margin:22px 0 18px;background:var(--white);border:3px solid var(--navy);border-left:12px solid var(--orange);border-radius:16px;padding:20px 22px 18px}
+.quote blockquote{margin:0}
+.quote blockquote p{margin:0 0 12px;font-size:17px;line-height:1.6;color:var(--ink)}
+.quote figcaption{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;color:var(--navy);font-size:15px}
+.quote figcaption b{font-weight:900;font-style:italic}
+.quote.short{margin-top:28px}
+.quote.short blockquote p{font-size:20px;font-weight:700;font-style:italic;color:var(--navy)}
+@media (max-width:640px){.quote{padding:16px 16px 14px;border-left-width:8px}.quote blockquote p{font-size:16px}.quote.short blockquote p{font-size:18px}}
+.evcol{display:grid;gap:16px;align-content:start}
